@@ -1,8 +1,3 @@
-Step 1 — Go to your repo:
-https://github.com/Dibyajyoti882/placehub
-Step 2 — Click "Add a README" or create new file called README.md
-Step 3 — Paste this:
-markdown# 🎓 PlaceHub — Student Placement Portal
 
 A full-stack student placement portal connecting students with recruiters through an admin-controlled platform.
 
